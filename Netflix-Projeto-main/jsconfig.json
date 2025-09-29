@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    /* 🚀 Projeto Netflix Clone com Vue 3 + Vuetify */
+    "allowJs": true,
+    
+    /* Alvo antigo para compatibilidade de browsers */
+    "target": "es5",
+    "module": "esnext",
+
+    /* Alias para imports no estilo "@/components/..." */
+    "baseUrl": "./",
+    "moduleResolution": "bundler",
+    "paths": {
+      "@/*": [
+        "src/*"
+      ]
+    },
+
+    /* Funcionalidades modernas do JS e suporte ao DOM */
+    "lib": [
+      "esnext",
+      "dom",
+      "dom.iterable",
+      "scripthost"
+    ]
+  },
+  "exclude": [
+    "node_modules",
+    "dist"
+  ]
+}
